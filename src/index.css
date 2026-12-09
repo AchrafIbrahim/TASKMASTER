@@ -1,1 +1,154 @@
 @import "tailwindcss";
+
+@theme {
+  --font-display: "Jockey One", sans-serif;
+  --font-body: "Manrope", sans-serif;
+}
+
+/*TITLE*/
+@utility text-title-xl {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  line-height: 4.5rem;
+  font-weight: 400;
+}
+@utility text-title-large {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 4rem;
+  font-weight: 400;
+}
+@utility text-title-medium {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  line-height: 3.5rem;
+  font-weight: 400;
+}
+
+/*HEADING*/
+@utility text-heading-h1 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  line-height: 3rem;
+  font-weight: 400;
+}
+@utility text-heading-h2 {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  line-height: 2.75rem;
+  font-weight: 400;
+}
+@utility text-heading-h3 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  line-height: 2.5rem;
+  font-weight: 400;
+}
+@utility text-heading-h4 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 2.25rem;
+  font-weight: 400;
+}
+@utility text-heading-h5 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 400;
+}
+@utility text-heading-h6 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 400;
+}
+
+/*BODY*/
+@utility text-body-xl {
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  line-height: 2rem;
+  font-weight: 400;
+}
+@utility text-body-large {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 400;
+}
+@utility text-body-medium {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+}
+@utility text-body-small {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  line-height: 1.375rem;
+  font-weight: 400;
+}
+@utility text-body-xs {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  line-height: 1.125rem;
+  font-weight: 400;
+}
+
+/*LABELS*/
+@utility text-label-large {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 500;
+}
+@utility text-label-medium {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+}
+@utility text-label-small {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 500;
+}
+@utility text-label-xs {
+  font-family: var(--font-body);
+  font-size: 0.625rem;
+  line-height: 0.875rem;
+  font-weight: 500;
+}
+@utility text-overline-large {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+@utility text-overline-small {
+  font-family: var(--font-body);
+  font-size: 0.625rem;
+  line-height: 1rem;
+  font-weight: 600;
+}
+
+/*CAPTION*/
+@utility text-caption-large {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+}
+@utility text-caption-medium {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  line-height: 1.125rem;
+  font-weight: 400;
+}
+@utility text-caption-small {
+  font-family: var(--font-body);
+  font-size: 0.625rem;
+  line-height: 0.875rem;
+  font-weight: 400;
+}
