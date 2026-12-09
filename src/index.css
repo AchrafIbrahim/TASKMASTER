@@ -1,8 +1,42 @@
 @import "tailwindcss";
 
 @theme {
+  /*FONT*/
   --font-display: "Jockey One", sans-serif;
   --font-body: "Manrope", sans-serif;
+
+  /*COLOR*/
+  --color-light-hover-tertiary: #d9e1ea;
+  --color-light-active-tertiary: #b0c2d4;
+  --color-tertiary: #003975;
+  --color-hover-tertiary: #003369;
+  --color-active-tertiary: #002e5e;
+
+  --color-neutral-white: #fcfdff;
+  --color-neutral-hover-white: #e3e4e6;
+  --color-neutral-active-white: #cacacc;
+
+  --color-neutral-black: #0f0903;
+  --color-neutral-hover-black: #0e0803;
+  --color-neutral-active-black: #0c0702;
+
+  --color-semantic-error: #eb4034;
+  --color-semantic-error-hover: #d43a2f;
+  --color-semantic-error-active: #bc332a;
+  --color-semantic-error-light-hover: #fce2e1;
+  --color-semantic-error-light-active: #f9c4c0;
+
+  --color-semantic-success: #3db343;
+  --color-semantic-success-hover: #37a13c;
+  --color-semantic-success-active: #318f36;
+  --color-semantic-success-light-hover: #e2f4e3;
+  --color-semantic-success-light-active: #c3e7c5;
+
+  --color-semantic-neutral: #6788f5;
+  --color-semantic-neutral-hover: #5d7add;
+  --color-semantic-neutral-active: #526dc4;
+  --color-semantic-neutral-light-hover: #e8edfe;
+  --color-semantic-neutral-light-active: #d0dafc;
 }
 
 /*TITLE*/
