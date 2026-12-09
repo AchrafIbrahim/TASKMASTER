@@ -13,12 +13,13 @@
   --color-active-tertiary: #002e5e;
 
   --color-neutral-white: #fcfdff;
-  --color-neutral-hover-white: #e3e4e6;
-  --color-neutral-active-white: #cacacc;
+  --color-neutral-white-hover: #e3e4e6;
+  --color-neutral-white-active: #cacacc;
 
   --color-neutral-black: #0f0903;
-  --color-neutral-hover-black: #0e0803;
-  --color-neutral-active-black: #0c0702;
+  --color-neutral-black-hover: #0e0803;
+  --color-neutral-black-active: #0c0702;
+  --color-neutral-black-light-active: #b5b3b1;
 
   --color-semantic-error: #eb4034;
   --color-semantic-error-hover: #d43a2f;
