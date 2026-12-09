@@ -1,4 +1,5 @@
 import { IconEdit } from "./components/icons/IconEdit";
+import { Button } from "./components/Button";
 
 export default function App() {
   return (
@@ -7,6 +8,7 @@ export default function App() {
         TASKMASTER
         <IconEdit className="size-4" />
       </h1>
+      <Button variant="danger">Delete</Button>
     </div>
   );
 }
