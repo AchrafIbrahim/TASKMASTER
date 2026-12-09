@@ -37,6 +37,11 @@
   --color-semantic-neutral-active: #526dc4;
   --color-semantic-neutral-light-hover: #e8edfe;
   --color-semantic-neutral-light-active: #d0dafc;
+
+  /*PADDING*/
+  --spacing-desktop: 4rem;
+  --spacing-ipad: 1.5rem;
+  --spacing-mobile: 1rem;
 }
 
 /*TITLE*/
