@@ -1,17 +1,19 @@
 import { TaskForm } from "./components/TaskForm";
 import { TaskItem } from "./components/TaskItem";
+import { TaskList } from "./components/TaskList";
+import { useTasks } from "./hooks/useTasks";
 
-export default function App() {
+function App() {
+  const { tasks, addTask, toggleTask, deleteTask } = useTasks();
   return (
-    <main className="mx-auto max-w-xl min-h-screen w-full p-mobile md:p-ipad lg:p-desktop flex justify-center">
-      <div className="max-w-132 w-full h-fit flex flex-col justify-center items-center gap-9">
-        <h1 className="text-title-xl text-neutral-black">TASKMASTER</h1>
-        <TaskForm onAdd={(text) => console.log("New Task:", text)}></TaskForm>
-        <ul className="w-full flex flex-col gap-3 p-4">
-          <TaskItem task={{ id: 1, text: "Task created shown here", done: false }} onToggle={(id) => console.log("toggle", id)} onDelete={(id) => console.log("delete", id)} />
-          <TaskItem task={{ id: 2, text: "Task created shown here", done: true }} onToggle={(id) => console.log("toggle", id)} onDelete={(id) => console.log("delete", id)} />
-        </ul>
+    <main className="flex min-h-screen w-full flex-col items-center justify-start p-mobile md:p-ipad lg:p-desktop">
+      <div className="flex w-full max-w-132 flex-col gap-9">
+        <h1 className="text-title-xl text-neutral-black text-center">TASKMASTER</h1>
+        <TaskForm onAdd={addTask}></TaskForm>
+        <TaskList className="w-full flex flex-col gap-3 p-4" tasks={tasks} onToggle={toggleTask} onDelete={deleteTask} />
       </div>
     </main>
   );
 }
+
+export default App;

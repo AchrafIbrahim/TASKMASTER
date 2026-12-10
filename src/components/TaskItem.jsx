@@ -16,7 +16,7 @@ export function TaskItem({ task, onToggle, onDelete }) {
             {done && <IconCheck className="size-3" />}
           </span>
         </span>
-        <span className={`wrap-break-word ${done ? "line-through" : ""}`}>{text}</span>
+        <span className={`min-w-0 wrap-anywhere ${done ? "line-through" : ""}`}>{text}</span>
       </label>
       {onDelete && (
         <div className="shrink-0">
