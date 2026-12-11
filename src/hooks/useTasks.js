@@ -1,7 +1,25 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
+
+const STORAGE_KEY = "taskmaster:tasks";
+const storage = window.localStorage;
+
+function loadTasks() {
+  try {
+    const saved = storage.getItem(STORAGE_KEY);
+    return saved ? JSON.parse(saved) : [];
+  } catch {
+    return [];
+  }
+}
 
 export function useTasks() {
-  const [tasks, setTasks] = useState([]);
+  const [tasks, setTasks] = useState(loadTasks);
+
+  useEffect(() => {
+    try {
+      storage.setItem(STORAGE_KEY, JSON.stringify(tasks));
+    } catch {}
+  }, [tasks]);
 
   function addTask(text) {
     const newTask = { id: crypto.randomUUID(), text, done: false };
