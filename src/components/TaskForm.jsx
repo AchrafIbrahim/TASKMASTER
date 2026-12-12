@@ -17,7 +17,7 @@ export function TaskForm({ onAdd, disabled = false }) {
 
   return (
     <form onSubmit={handleSubmit} className="flex gap-2.5 w-full">
-      <InputField type="text" maxlength="200" placeholder="Add task here..." aria-label="New Task" value={text} disabled={disabled} onChange={(e) => setText(e.target.value)}></InputField>
+      <InputField type="text" maxLength="200" placeholder="Add task here..." aria-label="New Task" value={text} disabled={disabled} onChange={(e) => setText(e.target.value)}></InputField>
       <Button variant="primary" type="submit">
         Add
       </Button>
