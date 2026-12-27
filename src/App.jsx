@@ -12,7 +12,7 @@ function App() {
         <TaskForm onAdd={addTask}></TaskForm>
         <TaskList className="w-full flex flex-col gap-3 p-4" tasks={tasks} onToggle={toggleTask} onDelete={deleteTask} />
       </div>
-      <footer className="mt-auto pt-12 text-center text-caption-small"> Designed by Ibrah Maula</footer>
+      <footer className="mt-auto pt-12 text-center text-caption-small"> Design by Ibrah Maula</footer>
     </main>
   );
 }
